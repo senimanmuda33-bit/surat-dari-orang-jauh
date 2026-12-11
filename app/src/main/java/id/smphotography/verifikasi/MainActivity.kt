@@ -42,7 +42,7 @@ class MainActivity : Activity() {
                     val day = SimpleDateFormat("yyyy-MM-dd", Locale.US).parse(date) ?: return@runOnUiThread
                     val parts = time.split(":")
                     val start = Calendar.getInstance().apply {
-                        time = day
+                        this.time = day
                         set(Calendar.HOUR_OF_DAY, parts.getOrNull(0)?.toIntOrNull() ?: 9)
                         set(Calendar.MINUTE, parts.getOrNull(1)?.toIntOrNull() ?: 0)
                         set(Calendar.SECOND, 0)
